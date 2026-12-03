@@ -1,0 +1,54 @@
+{
+  "mapId": "ecc-official-2024",
+  "version": 3,
+  "preparedAt": "2026-12-01",
+  "image": {
+    "file": "campus-map-blank-framework.png",
+    "width": 2048,
+    "height": 1351,
+    "sha256": "a3260b11fd46aa7217ad5bac6c1c1b03ffb87e3c3b0bc1927b92cbb3c8e25c2e"
+  },
+  "geometryFile": "buildings.geojson",
+  "coordinateSystem": {
+    "kind": "image-local",
+    "leafletCRS": "Simple",
+    "axisOrder": [
+      "x",
+      "y"
+    ],
+    "origin": "bottom-left",
+    "xDirection": "right",
+    "yDirection": "up",
+    "unit": "image-pixel"
+  },
+  "leafletBounds": [
+    [
+      0,
+      0
+    ],
+    [
+      1351,
+      2048
+    ]
+  ],
+  "source": {
+    "id": "M02",
+    "title": "校园生长地图空白框架底图（依据官方2024手绘地图重绘，无文字）",
+    "publisher": "本项目依据汕头大学东海岸校区官方地图重绘",
+    "kind": "project_derived_framework_map",
+    "url": "https://stuecc.stu.edu.cn/xqgl/xqdt.htm",
+    "imageUrl": "https://stuecc.stu.edu.cn/__local/4/D4/F5/19A29D9AF4AC611D467FA15A32D_C8296E1B_8E61C.png",
+    "retrievedAt": "2026-11-19",
+    "attribution": "底图：本项目依据汕头大学东海岸校区2024手绘地图重绘；交互范围：本项目依据官方图手工描绘",
+    "license": "派生示意底图，保留原官方地图署名和来源；未标明开放许可"
+  },
+  "geometryRole": "schematic_click_area",
+  "isSurveyed": false,
+  "limitations": [
+    "项目重绘的空白框架底图，保留道路、水系、绿地与校门，不含任何文字、建筑或场馆。",
+    "建筑轮廓位置、大小参考学校公开的2024版手绘图；示意点击范围不是建筑实测轮廓或经纬度数据。",
+    "滑动过程中的缩放仅表现生长动画，不表示真实施工进度、面积或体量变化。",
+    "食堂只表示图上对应的交互区域，不据此建立宿主楼归属或独立建筑身份。",
+    "主体育场选择看台及场内主体，排除相邻体育馆和室外田径训练场。"
+  ]
+}

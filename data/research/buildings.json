@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "0.2-research",
+  "updatedAt": "2026-12-01",
+  "sourceRegistry": "sources.json",
+  "recordCount": 10,
+  "scope": "第三阶段修订：仅保留地图生长所需的建筑名称、核验名称、完工年份、状态证据引用及生命周期事件；已移除仅服务于建筑详情面板的别名、收录范围、待核验说明、历史位置、未定年证据、项目背景与运营类事件。",
+  "timePrecision": "year",
+  "policies": {
+    "completionYear": "仅采用明确指向所列建筑的官方完工年份；证据不足为null，项目验收年不自动回填。",
+    "eventYear": "所有建筑状态事件只写年份；来源发布日期仅存于来源档案。",
+    "events": "只保留能参与建筑生命周期状态判定的事件（规划、施工、完工）；区分事实报道与公告计划，不把原始事件直接转换成地图状态枚举。",
+    "missingEvidence": "null表示本次未找到足够证据，不表示该建筑尚未建成。",
+    "detailPanelRemoved": "建筑详情面板已移除，别名、收录范围、待核验、历史位置、未定年证据与项目背景不再维护；名称与完工证据引用保留用于地图状态的可追溯性。"
+  },
+  "userDecisions": [
+    {
+      "topic": "单体完工证据不足",
+      "decision": "保留单体年份未知，另记项目时间（推荐）",
+      "affectedIds": ["ecc-stadium", "ecc-dormitory-a", "ecc-canteen-1", "ecc-canteen-2", "ecc-canteen-3"]
+    },
+    {
+      "topic": "时间粒度",
+      "decision": "所有建筑只写到年份，不写到月份",
+      "appliesTo": "所有建筑的完工及状态事件"
+    },
+    {
+      "topic": "建筑档案面板",
+      "decision": "彻底移除建筑详情面板，不再提供点击查看建筑信息",
+      "appliesTo": "前端面板、/api/v1/buildings/{building_id}接口及仅服务于该面板的资料字段"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "ecc-library-a",
+      "name": "A栋图书馆（主馆与副馆整体）",
+      "officialName": "A栋图书馆及学习中心",
+      "nameSourceRefs": ["S02", "S03"],
+      "completionYear": 2023,
+      "completionSourceRefs": ["S02", "S03"],
+      "events": [
+        {"year": 2023, "type": "formal_completion_confirmed", "evidenceStatus": "reported_actual", "scope": "explicitly_named_building_group", "sourceRefs": ["S03", "S02"], "note": "点名的图书馆、综合楼、行政楼、实验楼正式完工。"}
+      ]
+    },
+    {
+      "id": "ecc-complex-b",
+      "name": "B栋综合楼",
+      "officialName": "B栋综合楼",
+      "nameSourceRefs": ["S13"],
+      "completionYear": 2023,
+      "completionSourceRefs": ["S02", "S03"],
+      "events": [
+        {"year": 2023, "type": "formal_completion_confirmed", "evidenceStatus": "reported_actual", "scope": "explicitly_named_building_group", "sourceRefs": ["S03", "S02"]}
+      ]
+    },
+    {
+      "id": "ecc-administration-c",
+      "name": "C栋行政楼",
+      "officialName": "C栋校行政办公楼",
+      "nameSourceRefs": ["S02"],
+      "completionYear": 2023,
+      "completionSourceRefs": ["S02", "S03"],
+      "events": [
+        {"year": 2023, "type": "formal_completion_confirmed", "evidenceStatus": "reported_actual", "scope": "explicitly_named_building_group", "sourceRefs": ["S03", "S02"]}
+      ]
+    },
+    {
+      "id": "ecc-laboratory-d",
+      "name": "D栋实验楼",
+      "officialName": "D栋实验楼",
+      "nameSourceRefs": ["S13"],
+      "completionYear": 2023,
+      "completionSourceRefs": ["S02", "S03"],
+      "events": [
+        {"year": 2023, "type": "formal_completion_confirmed", "evidenceStatus": "reported_actual", "scope": "explicitly_named_building_group", "sourceRefs": ["S03", "S02"]}
+      ]
+    },
+    {
+      "id": "ecc-teaching-e",
+      "name": "E栋教学楼",
+      "officialName": "E栋教学楼",
+      "nameSourceRefs": ["S06"],
+      "completionYear": 2022,
+      "completionSourceRefs": ["S01", "S02"],
+      "events": [
+        {"year": 2022, "type": "construction_completed", "evidenceStatus": "reported_actual", "scope": "individual_building", "sourceRefs": ["S01", "S02"]}
+      ]
+    },
+    {
+      "id": "ecc-stadium",
+      "name": "一期亚青会场馆区主体育场（2.2万座）",
+      "officialName": "一期体育场馆区2.2万座体育场",
+      "nameSourceRefs": ["S01"],
+      "completionYear": null,
+      "completionSourceRefs": [],
+      "events": []
+    },
+    {
+      "id": "ecc-dormitory-a",
+      "name": "学生宿舍A座（用户称A栋）",
+      "officialName": "学生宿舍A座",
+      "nameSourceRefs": ["S12"],
+      "completionYear": null,
+      "completionSourceRefs": [],
+      "events": []
+    },
+    {
+      "id": "ecc-canteen-1",
+      "name": "第一食堂",
+      "officialName": "东海岸校区第一食堂",
+      "nameSourceRefs": ["S07", "S11"],
+      "completionYear": null,
+      "completionSourceRefs": [],
+      "events": []
+    },
+    {
+      "id": "ecc-canteen-2",
+      "name": "第二食堂",
+      "officialName": "东海岸校区第二食堂",
+      "nameSourceRefs": ["S07", "S11"],
+      "completionYear": null,
+      "completionSourceRefs": [],
+      "events": []
+    },
+    {
+      "id": "ecc-canteen-3",
+      "name": "第三食堂",
+      "officialName": "东海岸校区第三食堂",
+      "nameSourceRefs": ["S09", "S10", "S11"],
+      "completionYear": null,
+      "completionSourceRefs": [],
+      "events": []
+    }
+  ]
+}

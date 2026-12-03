@@ -1,0 +1,626 @@
+{
+  "type": "FeatureCollection",
+  "mapId": "ecc-official-2024",
+  "coordinateSystem": {
+    "kind": "image-local",
+    "leafletCRS": "Simple",
+    "axisOrder": [
+      "x",
+      "y"
+    ],
+    "origin": "bottom-left",
+    "xDirection": "right",
+    "yDirection": "up",
+    "unit": "image-pixel"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ecc-library-a",
+      "properties": {
+        "buildingId": "ecc-library-a",
+        "name": "A栋图书馆（主馆与副馆整体）",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          612,
+          654
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              532,
+              736
+            ],
+            [
+              520,
+              693
+            ],
+            [
+              497,
+              651
+            ],
+            [
+              515,
+              601
+            ],
+            [
+              656,
+              595
+            ],
+            [
+              692,
+              621
+            ],
+            [
+              697,
+              689
+            ],
+            [
+              728,
+              697
+            ],
+            [
+              735,
+              757
+            ],
+            [
+              550,
+              766
+            ],
+            [
+              532,
+              736
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-complex-b",
+      "properties": {
+        "buildingId": "ecc-complex-b",
+        "name": "B栋综合楼",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          710,
+          840
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              619,
+              886
+            ],
+            [
+              604,
+              840
+            ],
+            [
+              609,
+              801
+            ],
+            [
+              770,
+              777
+            ],
+            [
+              798,
+              867
+            ],
+            [
+              785,
+              903
+            ],
+            [
+              705,
+              902
+            ],
+            [
+              701,
+              917
+            ],
+            [
+              629,
+              925
+            ],
+            [
+              619,
+              886
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-administration-c",
+      "properties": {
+        "buildingId": "ecc-administration-c",
+        "name": "C栋行政楼",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          436,
+          908
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              370,
+              885
+            ],
+            [
+              476,
+              881
+            ],
+            [
+              500,
+              921
+            ],
+            [
+              488,
+              953
+            ],
+            [
+              391,
+              954
+            ],
+            [
+              370,
+              885
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-laboratory-d",
+      "properties": {
+        "buildingId": "ecc-laboratory-d",
+        "name": "D栋实验楼",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          372,
+          772
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              334,
+              846
+            ],
+            [
+              333,
+              808
+            ],
+            [
+              321,
+              802
+            ],
+            [
+              297,
+              747
+            ],
+            [
+              303,
+              720
+            ],
+            [
+              431,
+              704
+            ],
+            [
+              478,
+              716
+            ],
+            [
+              483,
+              849
+            ],
+            [
+              456,
+              849
+            ],
+            [
+              449,
+              876
+            ],
+            [
+              346,
+              877
+            ],
+            [
+              334,
+              846
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-teaching-e",
+      "properties": {
+        "buildingId": "ecc-teaching-e",
+        "name": "E栋教学楼",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          267,
+          575
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              232,
+              669
+            ],
+            [
+              219,
+              628
+            ],
+            [
+              196,
+              610
+            ],
+            [
+              169,
+              556
+            ],
+            [
+              178,
+              524
+            ],
+            [
+              333,
+              501
+            ],
+            [
+              360,
+              538
+            ],
+            [
+              388,
+              641
+            ],
+            [
+              354,
+              642
+            ],
+            [
+              364,
+              683
+            ],
+            [
+              256,
+              697
+            ],
+            [
+              232,
+              669
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-stadium",
+      "properties": {
+        "buildingId": "ecc-stadium",
+        "name": "一期亚青会场馆区主体育场（2.2万座）",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          1630,
+          672
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1495,
+              691
+            ],
+            [
+              1545,
+              637
+            ],
+            [
+              1625,
+              599
+            ],
+            [
+              1716,
+              579
+            ],
+            [
+              1757,
+              604
+            ],
+            [
+              1751,
+              663
+            ],
+            [
+              1698,
+              723
+            ],
+            [
+              1595,
+              762
+            ],
+            [
+              1507,
+              752
+            ],
+            [
+              1495,
+              691
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-dormitory-a",
+      "properties": {
+        "buildingId": "ecc-dormitory-a",
+        "name": "学生宿舍A座（用户称A栋）",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          832,
+          553
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              777,
+              574
+            ],
+            [
+              773,
+              529
+            ],
+            [
+              810,
+              512
+            ],
+            [
+              882,
+              539
+            ],
+            [
+              886,
+              587
+            ],
+            [
+              804,
+              611
+            ],
+            [
+              777,
+              574
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-canteen-1",
+      "properties": {
+        "buildingId": "ecc-canteen-1",
+        "name": "第一食堂",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          861,
+          688
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              795,
+              675
+            ],
+            [
+              843,
+              655
+            ],
+            [
+              911,
+              661
+            ],
+            [
+              934,
+              696
+            ],
+            [
+              887,
+              713
+            ],
+            [
+              813,
+              705
+            ],
+            [
+              795,
+              675
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-canteen-2",
+      "properties": {
+        "buildingId": "ecc-canteen-2",
+        "name": "第二食堂",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          884,
+          741
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              824,
+              758
+            ],
+            [
+              822,
+              736
+            ],
+            [
+              873,
+              713
+            ],
+            [
+              936,
+              728
+            ],
+            [
+              947,
+              761
+            ],
+            [
+              897,
+              788
+            ],
+            [
+              841,
+              779
+            ],
+            [
+              824,
+              758
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecc-canteen-3",
+      "properties": {
+        "buildingId": "ecc-canteen-3",
+        "name": "第三食堂",
+        "geometryRole": "schematic_click_area",
+        "isSurveyed": false,
+        "sourceRefs": [
+          "M02"
+        ],
+        "labelCoordinate": [
+          1154,
+          767
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1139,
+              785
+            ],
+            [
+              1124,
+              769
+            ],
+            [
+              1115,
+              744
+            ],
+            [
+              1137,
+              723
+            ],
+            [
+              1162,
+              733
+            ],
+            [
+              1187,
+              770
+            ],
+            [
+              1182,
+              826
+            ],
+            [
+              1147,
+              828
+            ],
+            [
+              1139,
+              785
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
